@@ -16,7 +16,7 @@ jobs:
     name: Build extension binaries
     uses: duckdb/extension-ci-tools/.github/workflows/_extension_distribution.yml@v2.0-cyanoptera
     with:
-      duckdb_version: v2.0-cyanoptera
+      duckdb_version: ccd05a7e9f954625623242c7735915231804d204
       ci_tools_version: v2.0-cyanoptera
       extension_name: smart_autocomplete
 
@@ -24,7 +24,7 @@ jobs:
     name: Code Quality Check
     uses: duckdb/extension-ci-tools/.github/workflows/_extension_code_quality.yml@v2.0-cyanoptera
     with:
-      duckdb_version: v2.0-cyanoptera
+      duckdb_version: ccd05a7e9f954625623242c7735915231804d204
       ci_tools_version: v2.0-cyanoptera
       extension_name: smart_autocomplete
       format_checks: 'format;tidy'
